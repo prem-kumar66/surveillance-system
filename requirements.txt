@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+ultralytics
+opencv-python
+sqlalchemy
+pydantic
+python-multipart
+pygame
